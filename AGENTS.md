@@ -108,7 +108,7 @@ Un file più specifico vince **dove parla**, e il suo silenzio non è una deroga
 - Prima di lavorare: `memory_context` con `project` = `roccobot`, poi la nota
   `regole-di-progetto/roccobot/rules.md` di One AI Memory; `Rules.md` di questo repo ne elenca i
   titoli.
-- **Ramo principale `main`**; la sessione titolare è `Tools` (registro nel brief), e le regole
+- **Ramo principale `main`**; la sessione titolare è `Oracolo` (registro nel brief), e le regole
   trasversali vivono nell'hub `Roccobot/roccobot.github.io`.
 - **Il `README.md` è un testo pubblico di Rocco, in inglese**: si cambia solo su sua richiesta,
   ogni fatto si verifica prima di scriverlo, e il datore di lavoro non si nomina senza il suo via
